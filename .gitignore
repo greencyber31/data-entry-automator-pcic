@@ -1,0 +1,36 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE Files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Data Files (likely containing sensitive information or large files)
+*.csv
+*.xlsm
+*.xlsx
+*.xls
+failed_entries.txt
+
+# Specific Data Directories
+/database N Json/
+
+# Logs
+*.log
